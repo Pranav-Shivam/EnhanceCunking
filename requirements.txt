@@ -1,0 +1,48 @@
+# FastAPI and Web Framework
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6  # For file upload support
+python-jose[cryptography]>=3.3.0  # For JWT tokens (optional)
+aiofiles>=23.2.1  # For async file operations
+
+# HTTP client for CouchDB
+httpx>=0.25.0
+requests>=2.31.0
+
+# Logging with Loguru (user preference)
+loguru>=0.7.2
+
+# Hybrid Document Extraction Requirements
+# Core extraction libraries
+pdfplumber>=0.9.0
+PyMuPDF>=1.23.0  # fitz package
+pdfminer.six>=20221105
+
+# Advanced table extraction (optional)
+camelot-py[cv]>=0.10.1  # Includes OpenCV
+tabula-py>=2.8.0
+
+# Machine Learning extraction (optional, heavy dependencies)
+# transformers>=4.21.0  # For Nougat
+# torch>=1.12.0  # PyTorch for ML models
+# torchvision>=0.13.0
+# Pillow>=9.0.0
+
+# Document format support
+python-docx>=0.8.11
+odfpy>=1.4.1  # OpenDocument format
+python-pptx>=0.6.21
+
+# Scalability and monitoring
+psutil>=5.9.0  # Memory monitoring
+tqdm>=4.64.0  # Progress bars
+
+# Background task processing
+celery>=5.3.0  # For async processing
+redis>=5.0.0  # For task queue
+
+# Testing and validation
+difflib  # Built-in, for text comparison
+pytest>=7.0.0
+pytest-benchmark>=4.0.0
+pytest-asyncio>=0.21.0
